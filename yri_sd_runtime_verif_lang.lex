@@ -39,7 +39,7 @@ final_state						"FINAL_STATE"
 begin_state						"BEGIN_STATE"
 start_state						"START_STATE"
 state									"STATE"
-string								"'"[ #@\t\n\.?_,()`a-zA-Z0-9]*"'"
+string								"'"[ =#@\t\n\.?_,()`a-zA-Z0-9]*"'"
 alpha_num							[_a-zA-Z]+[-_0-9a-zA-Z]*
 star_sign							"*"
 sharp_sign						"#"
